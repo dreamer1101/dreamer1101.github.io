@@ -1,2 +1,6 @@
-# dreamer1101.github.io
-Jing's Personal Blog &amp; Research Notes
+# Jing · 个人博客 / Space Notes
+https://dreamer1101.github.io/
+
+个人科研笔记、工作方法及生活随笔。科研内容注明原始资料、假设和可复算例子；生活随笔沿用原站存档，非科研事实。网站静态构建，GitHub Pages 从 main 分支根目录发布。
+
+2026-12-24：重写科研笔记，保留原站分类，新增 Walker 288 教学仿真；上线版共 9 篇文章及 11 项外部资料。仿真结果源于合成业务，不代表实测。旧版本保存在 Git 历史中。

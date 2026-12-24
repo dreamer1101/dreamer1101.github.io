@@ -1,0 +1,5 @@
+{
+  "note": "Actual standalone educational simulation run 2026-12-24, not field measurements, not the cited paper's reproduced numerical experiment. Summary metric export only; complete code and traces in Walker288_BeamHopping.zip delivered to the user separately.",
+  "constellation":{"planes":16,"satellites_per_plane":18,"phasing":0,"altitude_km":600,"inclination_deg":48,"epoch_utc":"2026-09-04T00:00:00Z","min_elevation_deg":20,"model":"two-body circular, spherical earth, approximate rotation"},
+  "simulation":{"duration_minutes":120,"slots":720,"slot_seconds":10,"seed":42,"beams_per_satellite":2,"beam_rate_mbps":30,"traffic_scale":1.0,"cells":45,"traffic":"synthetic"}
+}
